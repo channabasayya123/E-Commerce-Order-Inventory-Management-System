@@ -1,0 +1,8 @@
+Validation performed before delivery:
+- Reviewed table creation order and foreign-key dependencies.
+- Checked that sample inserts match the declared columns and parent records.
+- Checked trigger logic for stock deduction, quantity changes, item deletion, and cancellation restoration.
+- Checked reporting query structure and MySQL 8.0 feature usage.
+
+Environment limitation:
+- A MySQL Server/client is not installed in the build environment, so the script could not be executed against a real MySQL 8.0 server here. It is written for MySQL 8.0+ and should be run in MySQL Workbench for final environment validation.
